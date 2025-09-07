@@ -1,0 +1,214 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #fce4ec; 
+    color:black;
+}
+
+.one{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #e91e63;
+    color: black;
+    padding: 1rem;
+}
+
+.two{
+    font-weight: bolder;
+    font-size: 300%;
+ }
+
+ #search{                 
+    display: flex;
+    padding-left: 25%;
+    border-radius: 10px;
+ }
+
+ .nav{
+
+    display: flex;
+    list-style: none;
+    gap: 1.5em;
+    
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  #two{
+    font-weight: bold;
+      text-align: center;
+      font-family:Arial, Helvetica, sans-serif;
+      font-size: 200%;
+      padding-bottom: 1rem;
+      padding-top: 3rem;
+  }
+  .main{
+    display:flex;
+    padding-top: 3rem;
+    padding-left:10rem;
+}  
+
+.checked{
+    padding-left: 10rem;
+}
+
+.cotton{
+
+    padding-left: 4rem;
+
+}
+
+#three,#four,#five{
+    font-size: medium;
+    padding-left: 4rem;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 150%;
+}
+
+.main2{
+    display:flex;
+    padding-top: 3rem;
+    padding-left:10rem;
+
+}
+
+.flannel{
+   
+    padding-left: 12rem;
+}
+
+.knit{
+    padding-left: 10rem;
+}
+#six,#seven,#eight{
+
+    font-size: medium;
+    padding-left: 4rem;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 150%;
+    
+}
+
+#side{
+    padding-left: 10rem;
+    padding-top: 5rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.main3{
+    display: flex;
+    padding-top: 2rem;
+    padding-left: 10rem;
+}
+.same{
+    padding-left:7rem;
+}
+
+.printed{
+
+    padding-left:7rem;
+}
+
+.regular{
+    padding-left: 13rem;
+}
+
+.brown{
+    padding-left: 10rem;
+}
+
+#ten{
+
+    font-size: medium;
+    padding-right: 2rem;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 150%;
+    
+}
+
+#nine{
+    font-size: medium;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 150%;
+}
+
+#eleven{
+    font-size: medium;
+    padding-left: 1rem;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 150%;
+}
+
+.foot{
+    display: flex;
+     justify-content: space-between;
+     align-items: center;
+     background-color: #e91e63;
+     color: black;
+     padding: 3rem;
+     padding-top: 2rem;
+     margin-top: 5%;
+
+    
+}
+
+.tweleve{
+
+    padding-left: 12rem;
+}
+
+.thirteen{
+
+    padding-left: 2rem;
+    padding-bottom: 2rem;
+}
+
+.fourteen{
+
+    padding-right: 13rem;
+    padding-bottom: 2rem;
+}
+
+.main4{
+    display: flex;
+    padding-top: 2rem;
+    padding-left: 10rem;
+
+}
+
+#fourteen{
+     display: flex;
+    justify-content: center;
+}
+
+.strips{
+
+    padding-left: 5rem;
+}
+
+.check{
+
+    padding-left: 3rem;
+}
+
+#fifteen,#sixteen,#seventeen{
+
+    font-size: medium;
+    padding-right: 2rem;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 150%;
+    
+
+}
